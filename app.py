@@ -1,3 +1,33 @@
+"""
+============================================================
+THE 67 CHALLENGE — INSTALLATION GUIDE
+============================================================
+
+Requirements:
+- Python 3.10 or newer
+
+Installation:
+
+1. Download or clone the project:
+
+   git clone git@github.com:Chenboda01/My-First-Python-Code.git
+
+2. Enter the project folder:
+
+   cd My-First-Python-Code
+
+3. Run the game:
+
+   python app.py
+
+   If that does not work, try:
+
+   python3 app.py
+
+No external Python packages are required.
+============================================================
+"""
+
 import random
 import time
 

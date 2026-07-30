@@ -1,4 +1,4 @@
-# My-First-Python-Code — AGENTS.md
+# Python_Game — AGENTS.md
 
 ## What this is
 
@@ -19,7 +19,9 @@ No install step, no virtualenv, no requirements.
 | Path | Role |
 |---|---|
 | `app.py` | Entire game — entrypoint, game logic, all content |
-| `Python-Game/` | Separate nested repo (has its own `.git/`) — unrelated to the main game; do not modify |
+| `index.html` | GitHub Pages landing page at `chenboda01.github.io/Python_Game/` |
+| `AGENTS.md` | This file |
+| `.gitignore` | Ignores `.omo/` (OpenCode cache) |
 
 ## Architecture
 
@@ -42,7 +44,6 @@ Input at the Final Gate:
 
 - **No type hints anywhere** — do not add them; the file uses plain Python with dict-based state.
 - **No tests, no linter config, no formatter config** — do not introduce tooling the project does not use.
-- The nested `Python-Game/.git/` is its own repo. Never commit inside it. Never assume its files relate to the main game.
 - Game uses `raise SystemExit` for ending transitions — not `sys.exit()` or return codes.
 - `KeyboardInterrupt` and `EOFError` are handled at the top level with custom messages ("Ctrl+C cannot save you here" in Hell, graceful exit in the main game).
 - `heaven_game()` is the only section with a journal system and day-loop state.

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE 67 CHALLENGE</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background: #0d0d0d;
+            color: #00ff88;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        .terminal {
+            background: #111;
+            border: 2px solid #00ff88;
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 1.8rem;
+            letter-spacing: 4px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+            color: #00ff88;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-size: 0.85rem;
+        }
+
+        .section { margin-bottom: 1.8rem; }
+
+        .section-title {
+            color: #00ccff;
+            font-weight: bold;
+            font-size: 1rem;
+            margin-bottom: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p, li { font-size: 0.92rem; line-height: 1.7; color: #ccc; }
+
+        ul { list-style: none; padding-left: 0; }
+        li::before { content: "▸ "; color: #00ff88; }
+
+        .code {
+            background: #1a1a1a;
+            border-left: 3px solid #00ff88;
+            padding: 0.8rem 1rem;
+            margin: 0.6rem 0;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.82rem;
+            color: #00ff88;
+            border-radius: 0 6px 6px 0;
+            overflow-x: auto;
+        }
+
+        .code .comment { color: #666; }
+
+        .endings {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+
+        .ending-tag {
+            background: #1a1a1a;
+            border: 1px solid #222;
+            border-radius: 6px;
+            padding: 0.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+
+        .ending-tag .key {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .ending-tag .desc { color: #666; font-size: 0.72rem; }
+
+        a {
+            color: #00ccff;
+            text-decoration: none;
+        }
+
+        a:hover { text-decoration: underline; }
+
+        .footer {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #444;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 1rem; }
+            .terminal { padding: 1.2rem; }
+            h1 { font-size: 1.3rem; }
+            .endings { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="terminal">
+            <h1>⦿ THE 67 CHALLENGE ⦿</h1>
+            <div class="subtitle">— A Python Interactive Terminal Game —</div>
+
+            <div class="section">
+                <div class="section-title">About</div>
+                <p>
+                    THE 67 CHALLENGE is a single-file Python terminal game. You wake
+                    in a strange digital world, guided by 67-BOT through puzzles,
+                    mini-games, random events, and moral choices that decide your fate.
+                </p>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Quick Start</div>
+                <p>No installation required — just Python 3.10+ and one command:</p>
+                <div class="code">
+                    python app.py
+                </div>
+                <p style="margin-top: 0.5rem;">
+                    Or clone and run:
+                </p>
+                <div class="code">
+                    git clone git@github.com:Chenboda01/Python_Game.git<br>
+                    cd Python_Game<br>
+                    python app.py
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Features</div>
+                <ul>
+                    <li>Puzzles, mini-games, and random events</li>
+                    <li>Inventory, XP, achievements, and leveling</li>
+                    <li>Multiple endings based on your choices</li>
+                    <li>Zero external dependencies — standard library only</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Endings</div>
+                <div class="endings">
+                    <div class="ending-tag">
+                        <div class="key">67</div>
+                        <div class="desc">Heaven path</div>
+                    </div>
+                    <div class="ending-tag">
+                        <div class="key">41</div>
+                        <div class="desc">Hell path</div>
+                    </div>
+                    <div class="ending-tag">
+                        <div class="key">67 → 67</div>
+                        <div class="desc">Secret ending</div>
+                    </div>
+                    <div class="ending-tag">
+                        <div class="key">DEVELOPER</div>
+                        <div class="desc">Developer ending</div>
+                    </div>
+                    <div class="ending-tag" style="grid-column: span 2;">
+                        <div class="key">COOKIE</div>
+                        <div class="desc">Cookie ending (requires Golden Cookie)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Source</div>
+                <p>
+                    The entire game is a single file:
+                    <a href="https://github.com/Chenboda01/Python_Game/blob/main/app.py">app.py</a> (2534 lines).
+                </p>
+                <p>Repository: <a href="https://github.com/Chenboda01/Python_Game">github.com/Chenboda01/Python_Game</a></p>
+            </div>
+        </div>
+
+        <div class="footer">THE 67 CHALLENGE &mdash; built with Python</div>
+    </div>
+</body>
+</html>
